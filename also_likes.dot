@@ -1,0 +1,34 @@
+digraph AlsoLikes {
+    rankdir=LR;
+    node [shape=box];
+
+    subgraph cluster_readers {
+        label="Readers";
+        style=filled;
+        color=grey;
+
+        "b645" [style=filled, fillcolor=lightgreen];
+    }
+
+    subgraph cluster_documents {
+        label="Documents";
+        style=filled;
+        color=lightblue ;
+
+        "cfac" [style=filled, fillcolor=green];
+        "1b42" [style=filled, fillcolor=lightyellow];
+        "ffa6" [style=filled, fillcolor=lightyellow];
+        "429b" [style=filled, fillcolor=lightyellow];
+        "5860" [style=filled, fillcolor=lightyellow];
+        "ba6e" [style=filled, fillcolor=lightyellow];
+    }
+
+    // Has-read relationships
+    "280e" -> "cfac";
+    "b645" -> "cfac";
+    "b645" -> "1b42";
+    "b645" -> "ffa6";
+    "b645" -> "429b";
+    "b645" -> "5860";
+    "b645" -> "ba6e";
+}
