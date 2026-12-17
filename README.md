@@ -317,18 +317,4 @@ This project was developed collaboratively as part of an academic software devel
 
 The implementation demonstrates the practical application of Python programming, data analytics, recommendation algorithms, software engineering principles and visualization techniques to document interaction datasets.
 
-## Author and Contributions
 
-**Afwadh Vezhapilly Basheer**
-
-Project contributor with involvement in:
-
-- Python-based data processing and analytical functionality.
-- Geographic readership and browser usage analysis.
-- Reader-overlap-based recommendation algorithms.
-- Statistical and relationship network visualization.
-- Application interface development and functional validation.
-
-## Acknowledgements
-
-Developed collaboratively as part of an academic team project. Credit is extended to all original project contributors.
